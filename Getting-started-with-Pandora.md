@@ -1,7 +1,7 @@
 Pandora is a software framework that's used for pattern recognition in high energy physics experiments.
 
 ## I know nothing about Pandora, where do I begin?
-- If you are interesting on developing Pandora, probably the best starting place is to work through the slides for 2016 Pandora workshop that was held in Cambridge. You can find all of the resources [here](https://github.com/PandoraPFA/Documentation/tree/master/Pandora_LAr_Workshop).
+- If you are interesting in developing Pandora, probably the best starting place is to work through the slides for 2016 Pandora workshop that was held in Cambridge. You can find all of the resources [here](https://github.com/PandoraPFA/Documentation/tree/master/Pandora_LAr_Workshop).
   - Talks 1-3 compliment the [Pandora SDK paper](https://arxiv.org/abs/1506.05348), which is also useful to read.
   - Talks 4-7 compliment the [Pandora MicroBooNE paper](https://arxiv.org/abs/1708.03135), which is again very much worth reading. Please keep in mind that as the software develops, some of the algorithms described here will become out of date. But it's a good starting point!
   - Talk 8 and Exercises 1 & 6 are about interfacing with LArSoft. (If you know what LArSoft is already, then read them, if not then probably just come back to them when LArSoft comes into your life naturally)
