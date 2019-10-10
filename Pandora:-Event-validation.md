@@ -1,0 +1,1 @@
+Please see the [EventValidation.pdf](https://github.com/a-d-smith/cam-neutrino-onboarding/blob/master/EventValidation.pdf) slides from Steve Green for instructions about Pandora's event validation algorithm.
